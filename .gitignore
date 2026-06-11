@@ -1,0 +1,5 @@
+node_modules/
+dist/
+*.xlsx
+*.tgz
+.DS_Store
